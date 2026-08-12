@@ -1,0 +1,63 @@
+.menu-page {
+  padding: 28px 20px 60px;
+  flex: 1;
+}
+
+.menu-page__intro {
+  margin-bottom: 10px;
+}
+
+.menu-page__intro h1 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.menu-page__intro p {
+  color: var(--color-text-muted);
+}
+
+.menu-page__error {
+  color: var(--color-danger);
+  padding: 20px 0;
+}
+
+.menu-page__empty {
+  color: var(--color-text-muted);
+  padding: 30px 0;
+  text-align: center;
+}
+
+.menu-page__section {
+  margin-top: 24px;
+}
+
+.menu-page__section-title {
+  font-size: 1.3rem;
+  margin-bottom: 2px;
+}
+
+.menu-page__section-description {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+
+.menu-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.menu-page__toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-text);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 200;
+  font-size: 0.9rem;
+}
